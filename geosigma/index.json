@@ -41,6 +41,37 @@
           "German Power Plants"
         ]
       }
+    },
+    {
+      "id": "plus-de-deux-gigawatts",
+      "path": "plus-de-deux-gigawatts.json",
+      "description": "Power plants worldwide with capacity above two gigawatts.",
+      "tags": [
+        "energy",
+        "infrastructure",
+        "power-plants"
+      ],
+      "project": {
+        "id": "4394d701-a4be-48c2-b304-ec946d347e59",
+        "name": "Plus de Deux Gigawatts",
+        "createdAt": "2027-01-01T18:06:36.704Z",
+        "updatedAt": "2027-01-01T18:08:52.653Z"
+      },
+      "artifact": {
+        "format": "geosigma-project-metadata",
+        "formatVersion": 1,
+        "schemaVersion": 2,
+        "bytes": 1283,
+        "sha256": "938e89247017414dc3c2e48678d6076dbf29b760f78684590712bb416683caaa"
+      },
+      "summary": {
+        "layerCount": 1,
+        "datasetLayerCount": 1,
+        "totalPointCount": 470,
+        "layerNames": [
+          "Plus de Deux Gigawatts"
+        ]
+      }
     }
   ]
 }
