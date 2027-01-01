@@ -1,0 +1,46 @@
+{
+  "format": "geosigma-project-index",
+  "formatVersion": 1,
+  "title": "GeoSigma Projects",
+  "description": "Metadata-only GeoSigma projects published in OpenSigmaData.",
+  "projects": [
+    {
+      "id": "big-power",
+      "path": "big-power.json",
+      "description": "Power-plant dataset layers for eight countries and regions.",
+      "tags": [
+        "energy",
+        "infrastructure",
+        "power-plants"
+      ],
+      "project": {
+        "id": "243ab7ec-3ae7-4939-891f-28906f820513",
+        "name": "Big Power",
+        "createdAt": "2027-01-01T15:23:58.109Z",
+        "updatedAt": "2027-01-01T15:23:58.109Z"
+      },
+      "artifact": {
+        "format": "geosigma-project-metadata",
+        "formatVersion": 1,
+        "schemaVersion": 2,
+        "bytes": 8233,
+        "sha256": "9ee110adc2f57d3d77e6badc112f184a46f7c2d78a484bdbb701fe851d33cd29"
+      },
+      "summary": {
+        "layerCount": 8,
+        "datasetLayerCount": 8,
+        "totalPointCount": 24099,
+        "layerNames": [
+          "U.S. Power Plants",
+          "Canadian Power Plants",
+          "Chinese Power Plants",
+          "Great Britain Power Plants",
+          "Brazilian Power Plants",
+          "French Power Plants",
+          "Indian Power Plants",
+          "German Power Plants"
+        ]
+      }
+    }
+  ]
+}
